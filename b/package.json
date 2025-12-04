@@ -1,0 +1,24 @@
+{
+  "name": "b",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@huggingface/inference": "^4.5.3",
+    "@langchain/community": "^0.3.49",
+    "@langchain/core": "^0.3.63",
+    "@langchain/ollama": "^0.2.3",
+    "body-parser": "^2.2.0",
+    "dotenv": "^17.2.0",
+    "express": "^5.1.0",  
+    "langchain": "^0.3.30",
+    "mongoose": "^8.16.3",
+    "youtube-transcript": "^1.2.1"
+  }
+}
